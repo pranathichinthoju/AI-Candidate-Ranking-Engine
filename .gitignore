@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Models
+models/
+*.npy
+*.pkl
+*.bin
+
+# Outputs
+outputs/
+
+# Large dataset
+data/candidates.jsonl
+
+# Streamlit
+.streamlit/secrets.toml
+
+.vscode/
+.idea/
